@@ -49,6 +49,16 @@ Private Sub mnuLaunchEditorMatrixViewer_Click(
 End Sub
 
 
+Private Sub mnuLaunchTreeMatrixGrid_Click(
+        ByVal sender As Object, ByVal e As EventArgs)
+''--------------------------------------------------------------------
+''    メニュー「起動」－「Editor」－「TreeMatrixGrid」
+''--------------------------------------------------------------------
+    Dim frmTreeGrid As New TreeMatrixGridWindow()
+    frmTreeGrid.Show()
+End Sub
+
+
 Private Sub mnuLaunchSample_Click(ByVal sender As Object, ByVal e As EventArgs)
 ''--------------------------------------------------------------------
 ''    メニュー「起動」－「Sample」
