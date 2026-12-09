@@ -25,6 +25,9 @@
           <MenuItem Header="MatrixViewer"
               Click="mnuLaunchEditorMatrixViewer_Click"
           />
+          <MenuItem Header="TreeMatrixGrid"
+              Click="mnuLaunchEditorTreeMatrixGrid_Click"
+          />
         </MenuItem>
         <MenuItem Header="Sample" Click="mnuLaunchSample_Click" />
         <MenuItem Header="_Utils">
