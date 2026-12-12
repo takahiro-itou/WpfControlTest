@@ -6,6 +6,7 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:local="clr-namespace:ViewVb"
     xmlns:WpfControl="clr-namespace:WpfControl.Editor;assembly=WpfControl"
+    xmlns:WpfhVO="clr-namespace:WpfHelper.Views.Options;assembly=WpfControl"
     Title="Matrix Editor Test Window"
     Height="450" Width="600"
 >
@@ -40,13 +41,13 @@
           VerticalScrollBarVisibility="Auto"
       >
         <WpfControl:MatrixViewer.Layouts>
-          <WpfControl:MatrixLayout
+          <WpfhVO:GridViewLayout
               ColumnWidths="{Binding CustomWidths}"
               DefaultCellWidth="{Binding DefaultCellWidth}"
               DefaultCellHeight="{Binding DefaultCellHeight}"
               RowHeights="{Binding CustomHeights}"
           >
-          </WpfControl:MatrixLayout>
+          </WpfhVO:GridViewLayout>
         </WpfControl:MatrixViewer.Layouts>
         <WpfControl:MatrixViewer.Options>
           <WpfControl:MatrixOption
