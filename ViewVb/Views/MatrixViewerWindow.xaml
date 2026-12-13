@@ -48,10 +48,10 @@
           </WpfhVO:GridViewLayout>
         </WpfControl:MatrixViewer.Layouts>
         <WpfControl:MatrixViewer.Options>
-          <WpfControl:MatrixOption
+          <WpfhVO:GridViewOption
               HorizontalTextAlign="{Binding DefaultHorizontalTextAlign}"
           >
-          </WpfControl:MatrixOption>
+          </WpfhVO:GridViewOption>
         </WpfControl:MatrixViewer.Options>
       </WpfControl:MatrixViewer>
       <StackPanel
