@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+
+  <PropertyGroup Condition="'$(_BuildTopDir)' == ''">
+    <_BuildTopDir>$(MSBuildThisFileDirectory)</_BuildTopDir>
+    <_ObjBaseDir>$(_BuildTopDir)Objs\$(MSBuildProjectName)</_ObjBaseDir>
+    <_BinBaseDir>$(_BuildTopDir)Bin</_BinBaseDir>
+    <_LibBaseDir>$(_BuildTopDir)Libs</_LibBaseDir>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(MSBuildProjectExtension)' != '.vcxproj'">
+    <BaseIntermediateOutputPath
+        Condition="'$(BaseIntermediateOutputPath)' == ''"
+    >$(_ObjBaseDir)\</BaseIntermediateOutputPath>
+    <MSBuildProjectExtensionsPath
+        Condition="'$(MSBuildProjectExtensionsPath)' == ''"
+    >$(_ObjBaseDir)\</MSBuildProjectExtensionsPath>
+  </PropertyGroup>
+
+</Project>
